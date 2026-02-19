@@ -1,1 +1,3 @@
-console.log("Hello");
+document.addEventListener("DOMContentLoaded", function () {
+    console.log("Hello");
+});
